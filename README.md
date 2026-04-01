@@ -38,7 +38,7 @@ Permite registrar ingresos, gastos, presupuestos y obtener reportes financieros.
 ## Instalación
 
 ```bash
-git clone <repo>
+git clone https://github.com/hardraco/finanzas-personales-django.git
 cd proyecto
 python -m venv venv
 venv\Scripts\activate
