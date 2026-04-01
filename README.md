@@ -1,4 +1,4 @@
-# 💰 Sistema de Finanzas Personales - Django
+# Sistema de Finanzas Personales - Django
 
 ## Descripción
 API REST desarrollada con Django y Django REST Framework para la gestión de finanzas personales.
